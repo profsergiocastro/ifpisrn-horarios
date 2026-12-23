@@ -1,0 +1,94 @@
+---
+slug: /turma/licenciatura_em_matematica_ppc_2016
+description: Licenciatura em Matemática - PPC 2016
+sidebar_label: "PPC 2016"
+---
+import { Grid } from "@site/src/components/Grid";
+import BrowserOnly from "@docusaurus/BrowserOnly";
+export const data = {
+  title: "Licenciatura em Matemática - PPC 2016",
+  base: "",
+  weekClasses: [
+  {
+    "dayName": "Segunda-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Terça-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Quarta-Feira",
+    "dayClasses": [
+      {
+        "subject": "Prática Profissional IV",
+        "size": 1,
+        "teachers": [
+          "Sérgio Augusto Dias Castro"
+        ],
+        "classroom": "Sala 5-A",
+        "students": [
+          "Licenciatura em Matemática - PPC 2016"
+        ],
+        "time": "18:00 - 20:00",
+        "color": ""
+      },
+      {
+        "subject": "Tópicos de Física",
+        "size": 1,
+        "teachers": [
+          "Railton Vieira dos Santos"
+        ],
+        "classroom": "Sala 5-A",
+        "students": [
+          "Licenciatura em Matemática - PPC 2016"
+        ],
+        "time": "20:00 - 22:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Quinta-Feira",
+    "dayClasses": [
+      {
+        "subject": "Tópicos de Física",
+        "size": 1,
+        "teachers": [
+          "Railton Vieira dos Santos"
+        ],
+        "classroom": "Sala 5-A",
+        "students": [
+          "Licenciatura em Matemática - PPC 2016"
+        ],
+        "time": "18:00 - 20:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Sexta-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Sábado",
+    "dayClasses": []
+  }
+],
+  alert: ""
+}
+
+# Licenciatura em Matemática - PPC 2016
+
+<div>
+  {
+    <BrowserOnly>
+      {() => (
+        <Grid
+          title={data.title}
+          weekClasses={data.weekClasses}
+        />
+      )}
+    </BrowserOnly>
+  }
+</div>

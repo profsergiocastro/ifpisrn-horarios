@@ -1,0 +1,133 @@
+---
+slug: /professor/adriana_monteiro_da_silva
+description: Adriana Monteiro da Silva
+---
+import { Grid } from "@site/src/components/Grid";
+import BrowserOnly from "@docusaurus/BrowserOnly";
+export const data = {
+  title: "Adriana Monteiro da Silva",
+  base: "",
+  weekClasses: [
+  {
+    "dayName": "Segunda-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Terça-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Quarta-Feira",
+    "dayClasses": [
+      {
+        "subject": "Patrimônio Cultural e Regional",
+        "size": 1,
+        "teachers": [
+          "Adriana Monteiro da Silva"
+        ],
+        "classroom": "Sala 04",
+        "students": [
+          "Técnico em Guia de Turismo (Subsequente) - Módulo I (Manhã)"
+        ],
+        "time": "07:30 - 08:30",
+        "color": ""
+      },
+      {
+        "subject": "Turismo e Meio Ambiente Regional",
+        "size": 1,
+        "teachers": [
+          "Adriana Monteiro da Silva"
+        ],
+        "classroom": "Sala 04",
+        "students": [
+          "Técnico em Guia de Turismo (Subsequente) - Módulo I (Manhã)"
+        ],
+        "time": "10:00 - 12:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Quinta-Feira",
+    "dayClasses": [
+      {
+        "subject": "Cerimonial e Protocolo (público, social e acadêmico)",
+        "size": 1,
+        "teachers": [
+          "Adriana Monteiro da Silva"
+        ],
+        "classroom": "Sala 08",
+        "students": [
+          "Técnico Integrado em Eventos (Integrado) - 2º EVENTOS (Manhã)"
+        ],
+        "time": "07:30 - 09:30",
+        "color": ""
+      },
+      {
+        "subject": "Cerimonial e Protocolo (público, social e acadêmico)",
+        "size": 1,
+        "teachers": [
+          "Adriana Monteiro da Silva"
+        ],
+        "classroom": "Sala 10",
+        "students": [
+          "Técnico Integrado em Eventos (Integrado) - 2º EVENTOS (Tarde)"
+        ],
+        "time": "10:00 - 12:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Sexta-Feira",
+    "dayClasses": [
+      {
+        "subject": "Turismo e Meio Ambiente Regional",
+        "size": 1,
+        "teachers": [
+          "Adriana Monteiro da Silva"
+        ],
+        "classroom": "Sala 04",
+        "students": [
+          "Técnico em Guia de Turismo (Subsequente) - Módulo I (Manhã)"
+        ],
+        "time": "07:30 - 08:30",
+        "color": ""
+      },
+      {
+        "subject": "Patrimônio Cultural e Regional",
+        "size": 1,
+        "teachers": [
+          "Adriana Monteiro da Silva"
+        ],
+        "classroom": "Sala 04",
+        "students": [
+          "Técnico em Guia de Turismo (Subsequente) - Módulo I (Manhã)"
+        ],
+        "time": "10:00 - 12:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Sábado",
+    "dayClasses": []
+  }
+],
+  alert: ""
+}
+
+# Adriana Monteiro da Silva
+
+<div>
+  {
+    <BrowserOnly>
+      {() => (
+        <Grid
+          title={data.title}
+          weekClasses={data.weekClasses}
+        />
+      )}
+    </BrowserOnly>
+  }
+</div>

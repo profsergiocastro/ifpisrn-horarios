@@ -1,0 +1,108 @@
+---
+slug: /sala/laboratorio_de_gastronomia_1
+description: Laboratório de Gastronomia 1
+---
+import { Grid } from "@site/src/components/Grid";
+import BrowserOnly from "@docusaurus/BrowserOnly";
+export const data = {
+  title: "Laboratório de Gastronomia 1",
+  base: "",
+  weekClasses: [
+  {
+    "dayName": "Segunda-Feira",
+    "dayClasses": [
+      {
+        "subject": "Habilidades Básicas de Cozinha",
+        "size": 1,
+        "teachers": [
+          "Marilia Alves Marques de Souza"
+        ],
+        "classroom": "Laboratório de Gastronomia 1",
+        "students": [
+          "Técnico em Gastronomia (PROEJA) - 1º Período (Noite)"
+        ],
+        "time": "18:00 - 22:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Terça-Feira",
+    "dayClasses": [
+      {
+        "subject": "Cozinha Fria",
+        "size": 1,
+        "teachers": [
+          "Marilia Alves Marques de Souza"
+        ],
+        "classroom": "Laboratório de Gastronomia 1",
+        "students": [
+          "Tecnologia em Gastronomia - 3º Período (Noite)"
+        ],
+        "time": "19:00 - 22:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Quarta-Feira",
+    "dayClasses": [
+      {
+        "subject": "Habilidades e Técnicas Culinárias I",
+        "size": 1,
+        "teachers": [
+          "Marilia Alves Marques de Souza"
+        ],
+        "classroom": "Laboratório de Gastronomia 1",
+        "students": [
+          "Tecnologia em Gastronomia - 1º Período (Noite)"
+        ],
+        "time": "19:00 - 22:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Quinta-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Sexta-Feira",
+    "dayClasses": [
+      {
+        "subject": "Panificação",
+        "size": 1,
+        "teachers": [
+          "Evanir de Araujo Santos"
+        ],
+        "classroom": "Laboratório de Gastronomia 1",
+        "students": [
+          "Tecnologia em Gastronomia - 3º Período (Noite)"
+        ],
+        "time": "18:00 - 22:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Sábado",
+    "dayClasses": []
+  }
+],
+  alert: ""
+}
+
+# Laboratório de Gastronomia 1
+
+<div>
+  {
+    <BrowserOnly>
+      {() => (
+        <Grid
+          title={data.title}
+          weekClasses={data.weekClasses}
+        />
+      )}
+    </BrowserOnly>
+  }
+</div>

@@ -1,0 +1,93 @@
+---
+slug: /sala/lab_restaurante_e_bar
+description: Lab. Restaurante e Bar
+---
+import { Grid } from "@site/src/components/Grid";
+import BrowserOnly from "@docusaurus/BrowserOnly";
+export const data = {
+  title: "Lab. Restaurante e Bar",
+  base: "",
+  weekClasses: [
+  {
+    "dayName": "Segunda-Feira",
+    "dayClasses": [
+      {
+        "subject": "Organização de Buffets e Banquetes",
+        "size": 1,
+        "teachers": [
+          "Paulla Cristine Ribeiro de Almeida"
+        ],
+        "classroom": "Lab. Restaurante e Bar",
+        "students": [
+          "Técnico Integrado em Eventos (Integrado) - 3º EVENTOS (Manhã)"
+        ],
+        "time": "10:00 - 12:00",
+        "color": ""
+      },
+      {
+        "subject": "Harmonização de Bebidas",
+        "size": 1,
+        "teachers": [
+          "Paulla Cristine Ribeiro de Almeida"
+        ],
+        "classroom": "Lab. Restaurante e Bar",
+        "students": [
+          "Tecnologia em Gastronomia - 3º Período (Noite)"
+        ],
+        "time": "20:00 - 22:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Terça-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Quarta-Feira",
+    "dayClasses": [
+      {
+        "subject": "Serviços de Sala e Bar",
+        "size": 1,
+        "teachers": [
+          "Andryelle Alves da Silva"
+        ],
+        "classroom": "Lab. Restaurante e Bar",
+        "students": [
+          "Técnico Integrado em Eventos (Integrado) - 3º EVENTOS (Manhã)"
+        ],
+        "time": "10:00 - 12:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Quinta-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Sexta-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Sábado",
+    "dayClasses": []
+  }
+],
+  alert: ""
+}
+
+# Lab. Restaurante e Bar
+
+<div>
+  {
+    <BrowserOnly>
+      {() => (
+        <Grid
+          title={data.title}
+          weekClasses={data.weekClasses}
+        />
+      )}
+    </BrowserOnly>
+  }
+</div>

@@ -1,0 +1,80 @@
+---
+slug: /sala/laboratorio_de_gastronomia_2
+description: Laboratório de Gastronomia 2
+---
+import { Grid } from "@site/src/components/Grid";
+import BrowserOnly from "@docusaurus/BrowserOnly";
+export const data = {
+  title: "Laboratório de Gastronomia 2",
+  base: "",
+  weekClasses: [
+  {
+    "dayName": "Segunda-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Terça-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Quarta-Feira",
+    "dayClasses": [
+      {
+        "subject": "Gastronomia Brasileira II",
+        "size": 1,
+        "teachers": [
+          "Andryelle Alves da Silva"
+        ],
+        "classroom": "Laboratório de Gastronomia 2",
+        "students": [
+          "Tecnologia em Gastronomia - 3º Período (Noite)"
+        ],
+        "time": "19:00 - 22:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Quinta-Feira",
+    "dayClasses": [
+      {
+        "subject": "Confeitaria e Panificação",
+        "size": 1,
+        "teachers": [
+          "Evanir de Araujo Santos"
+        ],
+        "classroom": "Laboratório de Gastronomia 2",
+        "students": [
+          "Técnico em Gastronomia (PROEJA) - 6º Período (Noite)"
+        ],
+        "time": "18:00 - 22:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Sexta-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Sábado",
+    "dayClasses": []
+  }
+],
+  alert: ""
+}
+
+# Laboratório de Gastronomia 2
+
+<div>
+  {
+    <BrowserOnly>
+      {() => (
+        <Grid
+          title={data.title}
+          weekClasses={data.weekClasses}
+        />
+      )}
+    </BrowserOnly>
+  }
+</div>

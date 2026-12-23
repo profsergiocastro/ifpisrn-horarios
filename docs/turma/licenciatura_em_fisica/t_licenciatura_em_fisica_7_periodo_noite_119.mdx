@@ -1,0 +1,67 @@
+---
+slug: /turma/licenciatura_em_fisica_7_periodo_noite_119
+description: Licenciatura em Física - 7º Período (Noite) 119
+sidebar_label: "7º Período (Noite) 119"
+---
+import { Grid } from "@site/src/components/Grid";
+import BrowserOnly from "@docusaurus/BrowserOnly";
+export const data = {
+  title: "Licenciatura em Física - 7º Período (Noite) 119",
+  base: "",
+  weekClasses: [
+  {
+    "dayName": "Segunda-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Terça-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Quarta-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Quinta-Feira",
+    "dayClasses": [
+      {
+        "subject": "Lab. de Óptica e Física Moderna",
+        "size": 1,
+        "teachers": [
+          "Jose Moreira de Sousa"
+        ],
+        "classroom": "Indefinido",
+        "students": [
+          "Licenciatura em Física - 7º Período (Noite) 119"
+        ],
+        "time": "18:00 - 20:00",
+        "color": ""
+      }
+    ]
+  },
+  {
+    "dayName": "Sexta-Feira",
+    "dayClasses": []
+  },
+  {
+    "dayName": "Sábado",
+    "dayClasses": []
+  }
+],
+  alert: ""
+}
+
+# Licenciatura em Física - 7º Período (Noite) 119
+
+<div>
+  {
+    <BrowserOnly>
+      {() => (
+        <Grid
+          title={data.title}
+          weekClasses={data.weekClasses}
+        />
+      )}
+    </BrowserOnly>
+  }
+</div>
