@@ -33,7 +33,7 @@ function getDocsVersionsConfig() {
   };
 
   const versions: Record<string, {label: string}> = {
-    current: {label: data.current.version},
+    current: {label: `🚧 ${data.current.version} (prévia)`},
   };
 
   for (const row of data.history ?? []) {
@@ -101,7 +101,7 @@ const config: Config = {
           type: 'doc',
           docId: 'intro',
           position: 'left',
-          label: 'Quadro de Horários',
+          label: '🚧 Quadro de Horários',
         },
         {
           type: 'docsVersionDropdown',

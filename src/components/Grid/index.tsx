@@ -29,6 +29,7 @@ import {
 import { createLinkToEachClass } from '@site/src/utils/create-link-to-each-class'
 import { createHalfHourTimeSlots } from '@site/src/utils/create-time-slots'
 import { mergeAdjacentClasses } from '@site/src/utils/merge-adjacent-classes'
+import { useLocation } from '@docusaurus/router'
 
 interface GridProps {
   title?: string
@@ -77,6 +78,8 @@ export const GridContext = createContext({} as GridContextType)
 export function Grid({ title, time, weekClasses, textFooter }: GridProps) {
   // console.log(weekClasses)
   const safeTitle = title ?? ''
+  const location = useLocation()
+  const isCurrentVersion = !/\/docs\/\d{4}\.\d\.v\d+\//.test(location.pathname)
   const timeInitial = useMemo(() => createHalfHourTimeSlots(), [])
   const weekClassesPrepared = useMemo(
     () => setWeekClassesSettings(weekClasses, safeTitle, timeInitial, 'allColor'),
@@ -178,6 +181,24 @@ export function Grid({ title, time, weekClasses, textFooter }: GridProps) {
         timeInitial,
       }}
     >
+      {isCurrentVersion && (
+        <div
+          role="note"
+          style={{
+            margin: '0 0 1rem',
+            padding: '0.85rem 1rem',
+            border: '1px solid var(--ifm-color-warning-dark)',
+            borderRadius: '8px',
+            background: 'var(--ifm-color-warning-contrast-background)',
+            color: 'var(--ifm-color-warning-contrast-foreground)',
+          }}
+        >
+          🚧 <strong>Versão prévia dos horários de 2027.1.</strong> Esta é uma
+          versão de teste, ainda em construção, e não deve ser considerada
+          definitiva. Os horários podem passar por mudanças até a publicação
+          da versão final.
+        </div>
+      )}
       <GridContainer $gridRows={setGridTemplateRows(textFooter)} ref={gridRef} data-timetable-export-root="true">
         <Header />
         <Sidebar />
